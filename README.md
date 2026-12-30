@@ -1,6 +1,6 @@
-# LJH的网站
+# LJH
 
-🌐 **在线访问**：[https://xwz.ljhliu.dpdns.org](https://xwz.ljhliu.dpdns.org)
+🌐 **在线访问博客**：[https://xwz.ljhliu.dpdns.org](https://xwz.ljhliu.dpdns.org)
 
 [![Website](https://img.shields.io/badge/Website-在线访问-brightgreen)](https://xwz.ljhliu.dpdns.org)
 
