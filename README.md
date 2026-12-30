@@ -1,17 +1,17 @@
 # LJH
 
-🌐 **在线访问博客**：[https://xwz.ljhliu.dpdns.org](https://xwz.ljhliu.dpdns.org)  
-🖼️ **Lsky Pro 图床**：[https://lsky.ljhliu.dpdns.org](https://lsky.ljhliu.dpdns.org)
-
-[![Website](https://img.shields.io/badge/Website-在线访问-brightgreen)](https://xwz.ljhliu.dpdns.org)
-[![Lsky Pro](https://img.shields.io/badge/LskyPro-图床服务-blue)](https://lsky.ljhliu.dpdns.org)
-
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README.en.md">English</a> ·
   <a href="./README.zh-TW.md">繁體中文</a> ·
   <a href="./README.ja.md">日本語</a>
 </p>
+
+🌐 **在线访问博客**：[https://xwz.ljhliu.dpdns.org](https://xwz.ljhliu.dpdns.org)  
+🖼️ **Lsky Pro 图床**：[https://lsky.ljhliu.dpdns.org](https://lsky.ljhliu.dpdns.org)
+
+[![Website](https://img.shields.io/badge/Website-在线访问-brightgreen)](https://xwz.ljhliu.dpdns.org)
+[![Lsky Pro](https://img.shields.io/badge/LskyPro-图床服务-blue)](https://lsky.ljhliu.dpdns.org)
 
 ## 📖 项目简介
 
@@ -36,7 +36,3 @@
 ## 📝 更新记录
 
 - **最新版本**：网站正式上线并开放访问，新增 Lsky Pro 图床服务
-
----
-
-© ljhliu | Powered by GitHub Pages & DPDNS
