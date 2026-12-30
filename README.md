@@ -3,24 +3,24 @@
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README/README.en.md">English</a> ·
-  <a href="./README/README.zh-TW.md">繁體中文</a> ·
-  <a href="./README.ja.md">日本語</a> ·
-  <a href="./README.ko.md">한국어</a> ·
-  <a href="./README.fr.md">Français</a> ·
-  <a href="./README.de.md">Deutsch</a> ·
-  <a href="./README.es.md">Español</a> ·
-  <a href="./README.pt.md">Português</a> ·
-  <a href="./README.it.md">Italiano</a> ·
-  <a href="./README.ru.md">Русский</a> ·
-  <a href="./README.ar.md">العربية</a> ·
-  <a href="./README.hi.md">हिन्दी</a> ·
-  <a href="./README.th.md">ไทย</a> ·
-  <a href="./README.vi.md">Tiếng Việt</a> ·
-  <a href="./README.id.md">Indonesia</a> ·
-  <a href="./README.tr.md">Türkçe</a> ·
-  <a href="./README.nl.md">Nederlands</a> ·
-  <a href="./README.pl.md">Polski</a> ·
-  <a href="./README.uk.md">Українська</a>
+  <a href="./README/README/README.zh-TW.md">繁體中文</a> ·
+  <a href="./README/README.ja.md">日本語</a> ·
+  <a href="./README/README.ko.md">한국어</a> ·
+  <a href="./README/README.fr.md">Français</a> ·
+  <a href="./README/README.de.md">Deutsch</a> ·
+  <a href="./README/README.es.md">Español</a> ·
+  <a href="./README/README.pt.md">Português</a> ·
+  <a href="./README/README.it.md">Italiano</a> ·
+  <a href="./README/README.ru.md">Русский</a> ·
+  <a href="./README/README.ar.md">العربية</a> ·
+  <a href="./README/README.hi.md">हिन्दी</a> ·
+  <a href="./README/README.th.md">ไทย</a> ·
+  <a href="./README/README.vi.md">Tiếng Việt</a> ·
+  <a href="./README/README.id.md">Indonesia</a> ·
+  <a href="./README/README.tr.md">Türkçe</a> ·
+  <a href="./README/README.nl.md">Nederlands</a> ·
+  <a href="./README/README.pl.md">Polski</a> ·
+  <a href="./README/README.uk.md">Українська</a>
 </p>
 
 🌐 **在线访问博客**：[https://xwz.ljhliu.dpdns.org](https://xwz.ljhliu.dpdns.org)  
