@@ -3,7 +3,7 @@
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README/README.en.md">English</a> ·
-  <a href="./README/README/README.zh-TW.md">繁體中文</a> ·
+  <a href="./README/README.zh-TW.md">繁體中文</a> ·
   <a href="./README/README.ja.md">日本語</a> ·
   <a href="./README/README.ko.md">한국어</a> ·
   <a href="./README/README.fr.md">Français</a> ·
