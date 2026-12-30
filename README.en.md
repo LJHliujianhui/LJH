@@ -52,7 +52,3 @@ Welcome to **LJH's Website**! This project is hosted at `xwz.ljhliu.dpdns.org` a
 ## 📝 Changelog
 
 - **Latest**: Website officially launched and opened to the public, with Lsky Pro image hosting added
-
----
-
-© ljhliu | Powered by GitHub Pages & DPDNS
