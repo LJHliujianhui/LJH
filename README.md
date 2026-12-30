@@ -21,7 +21,7 @@
 
 点击下方链接直接进入网站：
 
-👉 **[进入 XWZ 网站](https://xwz.ljhliu.dpdns.org)**
+👉 **[进入LJH的小网站](https://xwz.ljhliu.dpdns.org)**
 
 ## 📝 更新记录
 
