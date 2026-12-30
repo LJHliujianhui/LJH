@@ -6,12 +6,11 @@
 [![Website](https://img.shields.io/badge/Website-在线访问-brightgreen)](https://xwz.ljhliu.dpdns.org)
 [![Lsky Pro](https://img.shields.io/badge/LskyPro-图床服务-blue)](https://lsky.ljhliu.dpdns.org)
 
-<!-- 语言切换 -->
 <p align="center">
-  <a href="./README.md"><kbd>简体中文</kbd></a> ·
-  <a href="./README.en.md"><kbd>English</kbd></a> ·
-  <a href="./README.zh-TW.md"><kbd>繁體中文</kbd></a> ·
-  <a href="./README.ja.md"><kbd>日本語</kbd></a>
+  <a href="./README.md">简体中文</a> ·
+  <a href="./README.en.md">English</a> ·
+  <a href="./README.zh-TW.md">繁體中文</a> ·
+  <a href="./README.ja.md">日本語</a>
 </p>
 
 ## 📖 项目简介
